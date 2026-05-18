@@ -1,0 +1,17 @@
+h1 {
+    background-color: coral;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer {
+   background-color: black;
+   color: white;
+   text-align: center;
+   padding: 10px;
+}
+
+.natacion-img {
+    width: 350px;
+}
